@@ -1,0 +1,13 @@
+Subject: Pipeline integrity question for {{company}}
+
+Hi {{firstName}},
+
+I noticed you work on the technical side at {{company}} — I wanted to ask how you're currently handling in-line inspection for your pipeline assets.
+
+We work with integrity teams across {{country}} and the wider region who are dealing with {{companyInsight}}. Our ILI tools (MFL, UT, geometry) are built to give actionable defect data without extended shutdowns.
+
+Would you have 15 minutes to discuss your current program?
+
+{{senderName}}
+{{senderTitle}}, {{senderCompany}}
+{{senderPhone}}

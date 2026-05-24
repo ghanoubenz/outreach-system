@@ -1,0 +1,13 @@
+Subject: ILI inspection vendor — {{company}}
+
+Hi {{firstName}},
+
+I'm reaching out to introduce ACME Integrity as a qualified vendor for in-line pipeline inspection services in your region.
+
+Many procurement teams we work with are focused on {{companyInsight}}. We hold certifications required for most national oil company frameworks and can provide full capability documentation for tender submissions.
+
+Would it make sense to get on your approved vendor list for upcoming inspection tenders?
+
+{{senderName}}
+{{senderTitle}}, {{senderCompany}}
+{{senderPhone}}

@@ -1,0 +1,10 @@
+Subject: Re: ACME Integrity — last note
+
+Hi {{firstName}},
+
+Final message. If pipeline inspection services are ever relevant to {{company}}'s agenda, I've attached a brief overview of what we offer.
+
+ACME Integrity has inspected over 50,000 km globally. Happy to reconnect whenever the timing makes sense.
+
+{{senderName}}
+{{senderTitle}}, {{senderCompany}}

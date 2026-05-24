@@ -1,0 +1,11 @@
+Subject: Re: ACME Integrity ILI — one last note
+
+Hi {{firstName}},
+
+Last message from me. I've attached our company brochure which covers our full track record — 50,000+ km inspected globally, including major operators in the Middle East and Africa.
+
+If there's an upcoming campaign or a specific line at {{company}} where you'd like a second opinion or competitive quote, I'd be glad to review it. No pressure — just reach out when the timing is right.
+
+{{senderName}}
+{{senderTitle}}, {{senderCompany}}
+{{senderPhone}}

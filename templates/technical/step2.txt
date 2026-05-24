@@ -1,0 +1,17 @@
+Subject: Re: Pipeline integrity — technical overview for {{company}}
+
+Hi {{firstName}},
+
+Following up from my last message. I've attached our technical data sheet which covers tool specs, detection thresholds, and reporting standards.
+
+A few things engineers typically ask about:
+- MFL: detects >10% wall loss across 4"–56" diameters
+- UT tools available for liquid lines requiring absolute wall thickness
+- Bidirectional tools for unpiggable or low-flow lines
+- Reports delivered to ASME B31.8S / API 1163 standards, raw data included
+
+If you have a specific line with unusual conditions (high H2S, foam-filled, low pressure), happy to discuss feasibility.
+
+{{senderName}}
+{{senderTitle}}, {{senderCompany}}
+{{senderPhone}}

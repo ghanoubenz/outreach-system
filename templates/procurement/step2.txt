@@ -1,0 +1,16 @@
+Subject: Re: ACME Integrity vendor qualification — capability docs
+
+Hi {{firstName}},
+
+Following up on my previous note. I've attached our capabilities overview, which includes:
+
+- Service range: MFL, UT, geometry ILI for liquid and gas pipelines (4"–56")
+- Regional experience: Middle East, Africa, Southeast Asia
+- Certifications: ISO 9001, API Q1, CSWIP, PCN Level 2 data analysts
+- Mobilization: typically 4–6 weeks from contract
+
+Happy to provide any additional documentation needed for your vendor qualification process.
+
+{{senderName}}
+{{senderTitle}}, {{senderCompany}}
+{{senderPhone}}

@@ -1,0 +1,12 @@
+Subject: Re: Pipeline integrity — {{company}}
+
+Hi {{firstName}},
+
+Following up briefly. ACME Integrity specializes in in-line inspection (ILI) for liquid and gas pipelines, with a proven track record across the Middle East, Africa, and Southeast Asia.
+
+The value for operators: accurate defect data without full shutdowns, regulatory-grade reports, and clear prioritization of repair spend.
+
+Would a short call make sense?
+
+{{senderName}}
+{{senderTitle}}, {{senderCompany}}

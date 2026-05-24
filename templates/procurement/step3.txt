@@ -1,0 +1,11 @@
+Subject: Re: ACME Integrity — final follow-up
+
+Hi {{firstName}},
+
+One last note. If {{company}} has any upcoming inspection tenders or vendor lists being refreshed, I'd appreciate the opportunity to submit our qualification package.
+
+I've attached our full company brochure for reference. Feel free to contact me directly when a relevant project comes up.
+
+{{senderName}}
+{{senderTitle}}, {{senderCompany}}
+{{senderPhone}}

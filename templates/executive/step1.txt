@@ -1,0 +1,12 @@
+Subject: Pipeline integrity for {{company}}
+
+Hi {{firstName}},
+
+A quick question — how is {{company}} currently managing pipeline integrity and in-line inspection across your asset base?
+
+I ask because most operators we work with in your region are dealing with {{companyInsight}}, and we've helped them address it without major operational disruption.
+
+Worth a 15-minute conversation?
+
+{{senderName}}
+{{senderTitle}}, {{senderCompany}}

@@ -1,0 +1,31 @@
+{
+  "name": "outreach-system",
+  "version": "2.0.0",
+  "description": "Portfolio-ready B2B outreach automation system",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "import": "ts-node src/index.ts import",
+    "intel": "ts-node src/index.ts intel",
+    "outreach": "ts-node src/index.ts outreach",
+    "status": "ts-node src/index.ts status"
+  },
+  "dependencies": {
+    "@azure/msal-node": "^2.6.6",
+    "chalk": "^4.1.2",
+    "commander": "^12.1.0",
+    "csv-parser": "^3.0.0",
+    "dotenv": "^16.4.5",
+    "exceljs": "^4.4.0",
+    "moment-timezone": "^0.5.45",
+    "node-fetch": "^2.7.0",
+    "winston": "^3.13.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@types/node-fetch": "^2.6.11",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  }
+}
