@@ -1,0 +1,18 @@
+{
+  "note": "Dummy schema for portfolio demonstration only.",
+  "type": "object",
+  "properties": {
+    "company": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string"
+    },
+    "approved": {
+      "type": "boolean"
+    }
+  }
+}
