@@ -1,62 +1,64 @@
 # Outreach System
 
-Portfolio-ready B2B outreach automation system for importing prospects, enriching company context, and running safe multi-step email campaigns.
+AI-assisted B2B outreach workflow for importing leads, segmenting contacts, drafting personalized messages, and tracking follow-ups with human approval.
 
 ## Problem
 
-Industrial sales teams often manage outreach through scattered spreadsheets, manual follow-ups, and inconsistent messaging. That makes it hard to personalize communication, respect local send windows, and track who has already been contacted. The result is slow review cycles, duplicated work, and missed opportunities.
+B2B outreach is repetitive, but unsafe automation can damage relationships if messages are inaccurate or sent without review. Teams also lose context when lead data, message drafts, and CRM updates are managed in separate places. A practical outreach system needs personalization, approval controls, and clear tracking.
 
 ## Solution
 
-This project turns a contact export into a controlled outbound workflow. It imports Apollo or Salesforce data, normalizes columns, classifies contacts by role, optionally collects company news, generates role-based email sequences, and tracks every send/reply state in an Excel workbook.
+This repository shows a portfolio-safe outreach automation system. It imports approved lead data, segments contacts, drafts role-aware messages, schedules approved email sequences, and records follow-up state without exposing real contact or campaign data.
 
-## Architecture
+## Workflow Infographic
 
-- CLI entrypoint: Commander-based TypeScript commands in `src/index.ts`.
-- Data layer: ExcelJS workbook manager for contacts, import hashes, deduplication, and validation.
-- Outreach logic: role classification, sequence scheduling, timezone windows, rate limits, and dry-run mode.
-- Email layer: Microsoft Graph client for sending and reply checking.
-- Intel layer: Bing News or Google RSS company research.
-- Templates: editable three-step email sequences by recipient persona.
+![Outreach workflow](docs/infographic.svg)
 
-## Key Design Decisions
+## System Architecture
 
-- Fuzzy import mapping uses a strict evidence rule: only map a source column when the fuzzy-match confidence is at least `0.85`. This prevents dangerous mis-mapping such as sending to a phone number column or treating a company field as a person name.
-- Dry-run is first-class so every campaign can be previewed before sending.
-- Timezone-aware windows avoid sending at odd local hours.
-- The system stores outreach state in a spreadsheet because non-technical sales operators can audit and correct it without learning a database tool.
-- Materials and private contact data are intentionally excluded from the public repo.
+- TypeScript command workflow for lead import, normalization, messaging, and status checks.
+- Template-driven message generation by audience type.
+- Email sending and reply-checking modules designed for Outlook/Azure-style integration.
+- Deduplication, validation, rate limiting, and follow-up sequencing.
 
-## Results
+## Tools Used
 
-- Reduced manual campaign review from roughly 2 weeks of spreadsheet cleanup to about 1 day of structured validation.
-- Cut repetitive follow-up and status-review effort by about 90%.
-- Created a reusable workflow for prospect import, segmentation, sequence generation, and reply-state tracking.
+Claude/GPT-style AI generation, Microsoft Outlook/Azure concepts, CRM/Salesforce-style workflow, TypeScript, approval gates, and structured templates.
 
-## Tech Stack
+## Key Features
 
-- TypeScript
-- Node.js
-- Microsoft Graph / Azure app auth
-- ExcelJS
-- Zod
-- Winston
-- Google RSS or Bing News API for company intel
+- Lead source import and validation.
+- Segmentation by role and company type.
+- AI-assisted message drafting.
+- Human approval before sending.
+- Scheduled follow-up sequence logic.
+- Reply tracking and CRM update workflow.
 
-## How To Run Locally
+## Example Workflow
 
-```bash
-npm install
-cp .env.example .env
-npm run build
-```
+1. Import a safe dummy contact file.
+2. Normalize and deduplicate leads.
+3. Select a segment and message template.
+4. Generate draft outreach.
+5. Approve, schedule, track replies, and update CRM status.
 
-Add a CSV export to `data/imports/` using the shape in `examples/contacts.sample.csv`, then run:
+## Business Impact
 
-```bash
-npm run import
-npm run outreach -- --dry-run
-npm run status
-```
+The system demonstrates how a sales team can turn manual prospecting into a repeatable workflow while keeping control over quality and compliance. It is built to improve speed, consistency, and follow-up discipline without exposing real email lists or client data.
 
-To send real email, configure Microsoft Graph credentials in `.env`, keep the first run in dry-run mode, and only disable `DRY_RUN` after reviewing the generated sequence.
+## Security & Data Privacy
+
+This repository is a portfolio-safe version of the system. All real client data, API keys, tender documents, CRM exports, generated proposals, calendar outputs, and operational results have been removed. Any files shown are empty placeholders or dummy samples created only to demonstrate the workflow structure.
+
+## How to Run Locally
+
+1. Copy `.env.example` to `.env` and add your own local credentials.
+2. Run `npm install`.
+3. Use only dummy contacts from `examples/contacts.sample.csv`.
+4. Run the TypeScript commands defined in `package.json`.
+
+## Future Improvements
+
+- Add a lightweight dashboard for approval queues.
+- Add CRM sync adapters.
+- Add automated A/B test reporting using dummy-safe metrics.

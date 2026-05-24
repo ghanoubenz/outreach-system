@@ -1,4 +1,2 @@
-first_name,last_name,email,company,title,country,source
-Sara,Malik,sara.malik@example.com,ACME Corp,Pipeline Integrity Manager,UAE,apollo
-James,Turner,james.turner@example.com,Northstar Energy,Procurement Lead,United States,salesforce
-Priya,Nair,priya.nair@example.com,BlueLine Utilities,VP Operations,India,apollo
+note,company,first_name,last_name,title,email,segment
+"This is dummy sample data created for portfolio demonstration only. No real client, company, tender, or operational data is included.","Demo Industrial Company","Alex","Demo","Operations Manager","example@demo.com","Demo Segment"
